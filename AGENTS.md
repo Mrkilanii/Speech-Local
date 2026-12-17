@@ -39,3 +39,7 @@ tested) and `SpeechLocal` (AppKit/SwiftUI app).
 the memory that was "flat", the prompt that "would not invent" — each was
 believed on inspection and disproved by measurement. Evidence lives in
 `docs/decisions/`; opinions do not.
+
+## Model routing
+
+- **Model routing** (Omar, 17 December 2026): every delegation follows the vault page `~/Documents/second-brain/wiki/concepts/Model Routing — Who Does What.md`. Fable and Codex Astra only route and read reviews, never build; Opus builds security, money, live data and anything Omar sees, and commits and deploys; Codex Sol builds bounded, test-checked work; Sonnet, Luna and Haiku research and look things up; test gates are background scripts. Two independent reviewers, different vendors where possible.
